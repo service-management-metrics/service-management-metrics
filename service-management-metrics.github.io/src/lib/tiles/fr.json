@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Éviter que les chiffres soient détournés",
+  "text": "Comprenez pourquoi les objectifs peuvent se retourner contre vous, et choisissez des mesures qui améliorent le service, pas seulement le score.",
+  "link": "Lire sur la loi de Goodhart"
+ },
+ {
+  "title": "Résoudre les problèmes plus vite",
+  "text": "Suivez la rapidité de votre réponse aux incidents et de leur résolution, pour repérer les retards et remettre chacun au travail plus tôt.",
+  "link": "Lire sur les délais de réponse aux incidents"
+ },
+ {
+  "title": "Savoir si les clients sont satisfaits",
+  "text": "Recueillez des retours simples et sincères sur la satisfaction, pour voir comment votre service est perçu et agir en conséquence.",
+  "link": "Lire sur la satisfaction client"
+ },
+ {
+  "title": "Démontrer la valeur obtenue",
+  "text": "Comparez ce que coûte votre service aux bénéfices qu'il apporte, pour défendre l'investissement de façon claire et équitable.",
+  "link": "Lire sur le retour sur investissement"
+ },
+ {
+  "title": "Mesurer avec discernement le travail assisté par l'IA",
+  "text": "Voyez comment savoir si l'IA aide vraiment votre équipe, sans vous laisser abuser par des chiffres gonflés ou flatteurs.",
+  "link": "Lire sur la mesure de l'IA"
+ },
+ {
+  "title": "Déployer les métriques sans crainte",
+  "text": "Introduisez la mesure de façon à bâtir la confiance, pour que votre équipe y voie un soutien et non de la surveillance.",
+  "link": "Lire sur le déploiement des métriques"
+ }
+]

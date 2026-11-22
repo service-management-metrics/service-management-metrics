@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Evitar que se manipulen las cifras",
+  "text": "Descubra por qué los objetivos pueden resultar contraproducentes y cómo elegir medidas que mejoren el servicio y no solo la puntuación.",
+  "link": "Leer sobre la ley de Goodhart"
+ },
+ {
+  "title": "Resolver los problemas más rápido",
+  "text": "Siga la rapidez con que responde a los incidentes y los resuelve, para detectar retrasos y que las personas vuelvan antes a trabajar.",
+  "link": "Leer sobre los tiempos de respuesta a incidentes"
+ },
+ {
+  "title": "Saber si los clientes están contentos",
+  "text": "Recoja opiniones sencillas y sinceras sobre la satisfacción, para ver cómo percibe la gente su servicio y actuar en consecuencia.",
+  "link": "Leer sobre la satisfacción del cliente"
+ },
+ {
+  "title": "Demostrar que merece la pena",
+  "text": "Compare lo que cuesta su servicio con los beneficios que aporta, para defender la inversión de forma clara y justa.",
+  "link": "Leer sobre el retorno de la inversión"
+ },
+ {
+  "title": "Medir con criterio el trabajo con IA",
+  "text": "Vea cómo saber si la IA ayuda de verdad a su equipo, sin dejarse engañar por cifras infladas o complacientes.",
+  "link": "Leer sobre la medición de la IA"
+ },
+ {
+  "title": "Introducir las métricas sin miedo",
+  "text": "Presente la medición de modo que genere confianza y su equipo la vea como un apoyo y no como vigilancia.",
+  "link": "Leer sobre cómo implantar métricas"
+ }
+]

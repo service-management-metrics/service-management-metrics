@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Ngăn con số bị thao túng",
+  "text": "Hiểu vì sao chỉ tiêu có thể phản tác dụng, và cách chọn thước đo cải thiện dịch vụ chứ không chỉ cải thiện điểm số.",
+  "link": "Đọc về định luật Goodhart"
+ },
+ {
+  "title": "Giải quyết sự cố nhanh hơn",
+  "text": "Theo dõi tốc độ phản hồi và xử lý sự cố để tìm ra điểm chậm trễ, giúp mọi người sớm quay lại làm việc.",
+  "link": "Đọc về thời gian phản hồi sự cố"
+ },
+ {
+  "title": "Biết khách hàng có hài lòng không",
+  "text": "Thu thập phản hồi đơn giản, thẳng thắn về mức hài lòng để thấy mọi người cảm nhận dịch vụ ra sao và hành động.",
+  "link": "Đọc về sự hài lòng của khách hàng"
+ },
+ {
+  "title": "Cho thấy giá trị đồng tiền",
+  "text": "So chi phí dịch vụ với lợi ích mang lại để trình bày lý do đầu tư một cách rõ ràng và công bằng.",
+  "link": "Đọc về lợi tức đầu tư"
+ },
+ {
+  "title": "Đo lường công việc có AI hỗ trợ một cách khôn ngoan",
+  "text": "Xem cách biết AI có thực sự giúp nhóm của bạn không, mà không bị đánh lừa bởi số liệu thổi phồng hay tâng bốc.",
+  "link": "Đọc về đo lường AI"
+ },
+ {
+  "title": "Triển khai chỉ số mà không gây lo sợ",
+  "text": "Đưa việc đo lường vào theo cách xây dựng niềm tin, để nhóm thấy đó là sự hỗ trợ chứ không phải giám sát.",
+  "link": "Đọc về triển khai chỉ số"
+ }
+]

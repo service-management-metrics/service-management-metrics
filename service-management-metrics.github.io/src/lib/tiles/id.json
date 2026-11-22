@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Cegah angka dimanipulasi",
+  "text": "Pahami mengapa target bisa berbalik merugikan, dan cara memilih ukuran yang memperbaiki layanan, bukan hanya skornya.",
+  "link": "Baca tentang hukum Goodhart"
+ },
+ {
+  "title": "Selesaikan masalah lebih cepat",
+  "text": "Pantau seberapa cepat Anda menanggapi dan menyelesaikan insiden, agar keterlambatan terlihat dan orang bisa kembali bekerja lebih awal.",
+  "link": "Baca tentang waktu respons insiden"
+ },
+ {
+  "title": "Ketahui apakah pelanggan puas",
+  "text": "Kumpulkan umpan balik kepuasan yang sederhana dan jujur, agar Anda tahu bagaimana orang merasakan layanan Anda dan bisa bertindak.",
+  "link": "Baca tentang kepuasan pelanggan"
+ },
+ {
+  "title": "Tunjukkan nilai untuk uang",
+  "text": "Bandingkan biaya layanan Anda dengan manfaat yang dihasilkan, agar dapat membuat alasan investasi yang jelas dan adil.",
+  "link": "Baca tentang laba atas investasi"
+ },
+ {
+  "title": "Ukur pekerjaan berbantuan AI dengan bijak",
+  "text": "Lihat cara menilai apakah AI benar-benar membantu tim Anda, tanpa tertipu angka yang digelembungkan atau menyenangkan.",
+  "link": "Baca tentang pengukuran AI"
+ },
+ {
+  "title": "Terapkan metrik tanpa rasa takut",
+  "text": "Perkenalkan pengukuran dengan cara yang membangun kepercayaan, agar tim melihatnya sebagai dukungan, bukan pengawasan.",
+  "link": "Baca tentang penerapan metrik"
+ }
+]

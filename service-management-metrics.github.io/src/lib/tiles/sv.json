@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Hindra att siffror manipuleras",
+  "text": "Förstå varför mål kan slå fel och hur du väljer mått som förbättrar servicen och inte bara poängen.",
+  "link": "Läs om Goodharts lag"
+ },
+ {
+  "title": "Lös problem snabbare",
+  "text": "Följ hur snabbt ni svarar på och löser incidenter, så att ni hittar förseningar och får folk i arbete igen tidigare.",
+  "link": "Läs om svars- och lösningstider"
+ },
+ {
+  "title": "Veta om kunderna är nöjda",
+  "text": "Samla in enkel, ärlig återkoppling om nöjdhet, så att du ser hur människor upplever din tjänst och kan agera på det.",
+  "link": "Läs om kundnöjdhet"
+ },
+ {
+  "title": "Visa värdet för pengarna",
+  "text": "Väg vad din tjänst kostar mot nyttan den ger, så att du kan argumentera tydligt och rättvist för investeringen.",
+  "link": "Läs om avkastning på investering"
+ },
+ {
+  "title": "Mät AI-stött arbete med omdöme",
+  "text": "Se hur du kan avgöra om AI verkligen hjälper ditt team, utan att luras av uppblåsta eller smickrande siffror.",
+  "link": "Läs om mätning av AI"
+ },
+ {
+  "title": "Inför mått utan rädsla",
+  "text": "Inför mätning på ett sätt som skapar förtroende, så att teamet ser det som stöd snarare än övervakning.",
+  "link": "Läs om att införa mått"
+ }
+]

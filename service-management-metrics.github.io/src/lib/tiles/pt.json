@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Impedir que os números sejam manipulados",
+  "text": "Perceba porque as metas podem sair pela culatra e como escolher medidas que melhorem o serviço e não apenas a pontuação.",
+  "link": "Ler sobre a lei de Goodhart"
+ },
+ {
+  "title": "Resolver problemas mais depressa",
+  "text": "Acompanhe a rapidez com que responde aos incidentes e os resolve, para encontrar atrasos e pôr as pessoas a trabalhar mais cedo.",
+  "link": "Ler sobre tempos de resposta a incidentes"
+ },
+ {
+  "title": "Saber se os clientes estão satisfeitos",
+  "text": "Recolha opiniões simples e sinceras sobre a satisfação, para ver como as pessoas sentem o seu serviço e agir em conformidade.",
+  "link": "Ler sobre satisfação do cliente"
+ },
+ {
+  "title": "Mostrar o valor obtido",
+  "text": "Compare o que o seu serviço custa com os benefícios que traz, para defender o investimento de forma clara e justa.",
+  "link": "Ler sobre retorno do investimento"
+ },
+ {
+  "title": "Medir com bom senso o trabalho com IA",
+  "text": "Veja como saber se a IA está mesmo a ajudar a sua equipa, sem se deixar enganar por números inflacionados ou lisonjeiros.",
+  "link": "Ler sobre a medição da IA"
+ },
+ {
+  "title": "Lançar métricas sem medo",
+  "text": "Introduza a medição de forma a criar confiança, para que a equipa a veja como apoio e não como vigilância.",
+  "link": "Ler sobre como lançar métricas"
+ }
+]

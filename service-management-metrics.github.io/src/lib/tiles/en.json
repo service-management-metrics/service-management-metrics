@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Stop numbers being gamed",
+  "text": "Learn why targets can backfire, and how to choose measures that improve service instead of just improving the score.",
+  "link": "Read about Goodhart's law"
+ },
+ {
+  "title": "Fix problems faster",
+  "text": "Track how quickly you respond to and resolve incidents, so you can find delays and get people working again sooner.",
+  "link": "Read about incident response times"
+ },
+ {
+  "title": "Know if customers are happy",
+  "text": "Gather simple, honest feedback on satisfaction, so you can see how people feel about your service and act on it.",
+  "link": "Read about customer satisfaction"
+ },
+ {
+  "title": "Show the value for money",
+  "text": "Weigh what your service costs against the benefits it brings, to make a clear and fair case for investment.",
+  "link": "Read about return on investment"
+ },
+ {
+  "title": "Measure AI-assisted work sensibly",
+  "text": "See how to tell whether AI is genuinely helping your team, without being fooled by inflated or flattering numbers.",
+  "link": "Read about AI in measurement"
+ },
+ {
+  "title": "Roll out metrics without fear",
+  "text": "Introduce measurement in a way that builds trust, so your team sees it as support for them rather than surveillance.",
+  "link": "Read about rolling out metrics"
+ }
+]
