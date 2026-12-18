@@ -57,4 +57,4 @@ git remote add site git@github.com:service-management-metrics/service-management
 bin/deploy-site
 ```
 
-`bin/deploy-site` runs `git subtree push --prefix=service-management-metrics.github.io site main`. The workflow in `.github/workflows/deploy.yml` then builds and publishes to GitHub Pages. In the site repository's settings, set Pages → Source to "GitHub Actions".
+`bin/deploy-site` splits this directory's history with `git subtree split` and pushes it to the site repository's `main`, adding a merge commit when the two histories have diverged. It never forces, and it stops if the site repository has content that was never in the monorepo. The workflow in `.github/workflows/deploy.yml` then builds and publishes to GitHub Pages. In the site repository's settings, set Pages → Source to "GitHub Actions".

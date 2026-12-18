@@ -5,6 +5,11 @@
 #   bin/deploy-site            push the subtree to the `site` remote's main branch
 #   bin/deploy-site --dry-run  show what would be pushed
 #
+# The site repository has merge commits that exist only there, so a plain
+# `git subtree push` is rejected. When the histories have diverged, this script
+# joins them with a merge commit that takes its files from here, and pushes that.
+# It never forces, and it stops if the site has content that was never here.
+#
 # One-time setup:
 #
 #   git remote add site git@github.com:service-management-metrics/service-management-metrics.github.io.git
@@ -27,10 +32,47 @@ git remote get-url "$REMOTE" >/dev/null 2>&1 || {
   exit 1
 }
 
-if [ "${1:-}" = "--dry-run" ]; then
-  echo "would run: git subtree push --prefix=$PREFIX $REMOTE $BRANCH"
-  git subtree split --prefix="$PREFIX" >/dev/null && echo "subtree split OK"
+DRY_RUN=
+[ "${1:-}" != "--dry-run" ] || DRY_RUN=1
+
+split=$(git subtree split -q --prefix="$PREFIX")
+
+# Exit status 2 means the branch does not exist yet (the first publish).
+status=0
+git ls-remote --exit-code "$REMOTE" "refs/heads/$BRANCH" >/dev/null || status=$?
+case $status in
+  0)
+    git fetch -q "$REMOTE" "refs/heads/$BRANCH"
+    tip=$(git rev-parse FETCH_HEAD)
+    ;;
+  2) tip= ;;
+  *) echo "deploy-site: cannot read $REMOTE" >&2; exit 1 ;;
+esac
+
+if [ -z "$tip" ] || git merge-base --is-ancestor "$tip" "$split"; then
+  commit=$split
+  how="fast-forward"
+elif git merge-base --is-ancestor "$split" "$tip" &&
+  [ "$(git rev-parse "$tip^{tree}")" = "$(git rev-parse "$split^{tree}")" ]; then
+  echo "deploy-site: $REMOTE/$BRANCH is already up to date"
+  exit 0
+else
+  # Merging replaces the site's files with ours, so first make sure the site's
+  # current files are a version we already have in our own history.
+  tree=$(git rev-parse "$tip^{tree}")
+  if ! git log --format=%T "$split" | grep -x "$tree" >/dev/null; then
+    echo "deploy-site: $REMOTE/$BRANCH ($tip) has content that was never in $PREFIX/ here." >&2
+    echo "Someone may have changed the site repository directly, or this checkout is behind." >&2
+    echo "Bring those changes into the monorepo first; nothing was pushed." >&2
+    exit 1
+  fi
+  commit=$(git commit-tree "$split^{tree}" -p "$tip" -p "$split" -m "Merge remote site main; deploy")
+  how="merge with the site's own history"
+fi
+
+if [ -n "$DRY_RUN" ]; then
+  echo "would push $commit to $REMOTE $BRANCH ($how)"
   exit 0
 fi
 
-git subtree push --prefix="$PREFIX" "$REMOTE" "$BRANCH"
+git push "$REMOTE" "$commit:refs/heads/$BRANCH"
