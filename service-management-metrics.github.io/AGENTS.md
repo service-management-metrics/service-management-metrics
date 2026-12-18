@@ -17,7 +17,7 @@ Guidance for AI agents working in `service-management-metrics.github.io/`. The g
 - **Prerendered, always.** `src/routes/+layout.ts` sets `prerender = true`. Every route must be prerenderable; a new dynamic route needs an `entries()` export.
 - **Content stays server-side.** Anything reading `src/content/` lives in `src/lib/server/`.
 - **Lily components are headless.** They carry class names and no styles. Put all styling in `static/assets/style.css`, never in a component `<style>` block.
-- **Lily packages come from npm.** Theme CSS comes from `@lilydesignsystem/themes` via `scripts/sync-themes.sh` (run by `postinstall`), generic default themes only; `static/assets/themes/` is gitignored and generated.
+- **Lily packages come from npm.** Theme CSS comes from `@lilydesignsystem/themes` via `scripts/sync-themes.sh` (run by `postinstall`), all themes, with UK and US themes last in the picker; `static/assets/themes/` is gitignored and generated.
 - **UI strings** come from Sveltia I18n: add a key to `src/lib/locales/en-001.json` and use `_('key')` from `#lib/i18n.js`. Never hard-code visible English in a component.
 - **`src/lib/locales.ts` must stay a plain module** (no `import.meta.glob`), because `src/params.ts` loads it in Node.
 - **Sveltia keeps the active locale in a singleton.** That is safe here because pages are prerendered one at a time at build time and the app runs only in the browser. Do not add a runtime server.

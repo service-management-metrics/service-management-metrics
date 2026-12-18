@@ -18,19 +18,19 @@
   import { sectionPath, segment } from '#lib/segments.js';
 
   /**
-   * `DEFAULT_THEMES`, minus the institution-specific themes (NHS
-   * England/Scotland/Wales, UK GOV.UK GDS, US USWDS) that
-   * `scripts/sync-themes.sh` excludes when it copies
-   * `@lilydesignsystem/themes` into `static/assets/themes/` — this book is
-   * not any of those institutions. Every excluded slug starts with
-   * `united-kingdom-` or `united-states-`, matching that script's own
-   * prefix filter, so the two stay in sync without a duplicated name list.
-   * Without this, the picker would offer a theme with no stylesheet behind
-   * it to load.
+   * Every Lily default theme, with the UK and US themes last, as
+   * `spec/lily-design-system-svelte-with-picker-bar/index.md` requires.
+   * `DEFAULT_THEMES` is already alphabetical by the name shown, so splitting
+   * it keeps each group in order. `sortThemes: false` (in `themeProps` below)
+   * stops the picker from merging the two groups again.
+   * `scripts/sync-themes.sh` copies every theme's stylesheet.
    */
-  const GENERIC_THEMES = DEFAULT_THEMES.filter(
-    (slug) => !slug.startsWith('united-kingdom-') && !slug.startsWith('united-states-')
-  );
+  const isUkOrUsTheme = (slug: string) =>
+    slug.startsWith('united-kingdom-') || slug.startsWith('united-states-');
+  const THEMES = [
+    ...DEFAULT_THEMES.filter((slug) => !isUkOrUsTheme(slug)),
+    ...DEFAULT_THEMES.filter(isUkOrUsTheme)
+  ];
 
   let { children } = $props();
 
@@ -220,10 +220,11 @@
       linkProps={{ navigate: searchNavigate }}
       searchProps={{ navigate: searchNavigate }}
       themesUrl="/assets/themes/"
-      themes={browser ? GENERIC_THEMES : []}
+      themes={browser ? THEMES : []}
       themeProps={{
         defaultValue: 'light',
         detectFromSystem: true,
+        sortThemes: false,
         storageKey: 'service-management-metrics-theme'
       }}
       locales={browser ? LOCALE_SLUGS : []}
