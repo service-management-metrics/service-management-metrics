@@ -33,6 +33,9 @@ importers:
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7.3.3
         version: 7.3.3(svelte@5.60.2)(vite@8.4.1)
+      lightningcss:
+        specifier: ^1.33.0
+        version: 1.33.0
       svelte:
         specifier: ^5.60.2
         version: 5.60.2
