@@ -1,6 +1,5 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { goto } from '$app/navigation';
   import { DEFAULT_LOCALE, LOCALE_SLUGS, isLocale, localeForLanguageTag } from '#lib/book.js';
   import { HERO, ENDONYMS } from '#lib/hero.js';
   import { _ } from '#lib/i18n.js';
@@ -37,8 +36,10 @@
   // `/` has no content of its own: send the reader to their locale. A query
   // (`/?<target>`) is a site search handled by SearchGate in the layout, so it
   // must not be redirected away.
+  // A full navigation, not goto(): swapping this stub for the locale page
+  // in place shifts the layout under the reader (Lighthouse CLS).
   onMount(() => {
-    if (!location.search) goto(sectionPath(preferredLocale(), 'contents'), { replaceState: true });
+    if (!location.search) location.replace(sectionPath(preferredLocale(), 'contents'));
   });
 </script>
 
