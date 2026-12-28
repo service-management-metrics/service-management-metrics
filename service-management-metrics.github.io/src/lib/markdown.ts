@@ -6,6 +6,7 @@
 // needs a client-side markdown parser.
 
 import { Marked, Renderer } from 'marked';
+import { accessibleMarkup } from './accessible-markdown.js';
 
 /** The stock table renderer, so the override below only has to add a wrapper. */
 const defaultTable = Renderer.prototype.table;
@@ -152,6 +153,6 @@ export function parse(markdown: string): Document {
     }
   }
 
-  const html = marked.parse(fixCjkEmphasis(rest.join('\n'))) as string;
+  const html = marked.use(accessibleMarkup).parse(fixCjkEmphasis(rest.join('\n'))) as string;
   return { title, lead, html, headings };
 }
